@@ -43,8 +43,8 @@ jobs:
     - name: (Setup) Java Development Kit (JDK) ${{env.JAVA_VERSION}}
       uses: actions/setup-java@v6
       with:
-        distribution: 'adopt'
-        java-version: ${{env.JAVA_VERSION}}
+        distribution: 'temurin'
+        java-version: '${{env.JAVA_VERSION}}'
         cache: 'maven'
         
     - name: (Maven) Build
